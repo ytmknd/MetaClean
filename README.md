@@ -63,6 +63,22 @@ To preview the production build locally:
 npm run preview
 ```
 
+## GitHub Pages
+
+The repository includes a GitHub Actions workflow that builds and deploys the `main` branch to GitHub Pages.
+
+The published site is available at:
+
+<https://ytmknd.github.io/MetaClean/>
+
+The Pages build uses the `/MetaClean/` base path:
+
+```bash
+npm run build:pages
+```
+
+In the GitHub repository, open **Settings > Pages** and set **Build and deployment > Source** to **GitHub Actions**. Future pushes to `main` will deploy automatically.
+
 ## Testing
 
 The end-to-end test verifies automatic language selection, PNG and PDF metadata removal, before-and-after comparison, and ZIP downloads.
